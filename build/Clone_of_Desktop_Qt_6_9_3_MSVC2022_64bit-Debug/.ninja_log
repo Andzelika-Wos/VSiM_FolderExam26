@@ -1,0 +1,47 @@
+# ninja log v6
+14	98	8180697325247826	CMakeFiles/PreBuildCommandCV	6a5d2032480ad4cf
+14	98	8180697325247826	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandCV	6a5d2032480ad4cf
+7	101	8180697325172826	CMakeFiles/PreBuildCommandCF	69bc4921b3722d38
+7	101	8180697325172826	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandCF	69bc4921b3722d38
+20	111	8180697325302848	CMakeFiles/PreBuildCommandTF	df49320650e17666
+20	111	8180697325302848	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandTF	df49320650e17666
+25	117	8180697325362886	CMakeFiles/PreBuildCommandTV	4b2d793f03a61bf7
+25	117	8180697325362886	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandTV	4b2d793f03a61bf7
+117	395	8180697328568197	VSiM_FolderExam_autogen/timestamp	f0185f0ad11525d3
+117	395	8180697328568197	VSiM_FolderExam_autogen/mocs_compilation.cpp	f0185f0ad11525d3
+117	395	8180697328568197	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/VSiM_FolderExam_autogen/timestamp	f0185f0ad11525d3
+117	395	8180697328568197	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/VSiM_FolderExam_autogen/mocs_compilation.cpp	f0185f0ad11525d3
+398	427	8180697329339837	.qt/rcc/qrc_VSiM_FolderExam.cpp	e8a74a9b40d9d62e
+398	427	8180697329339837	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/.qt/rcc/qrc_VSiM_FolderExam.cpp	e8a74a9b40d9d62e
+468	538	8180697329784935	CMakeFiles/VSiM_FolderExam.dir/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/.qt/rcc/qrc_VSiM_FolderExam.cpp.obj	a3a60aff82c179ba
+455	1866	8180697329659929	CMakeFiles/VSiM_FolderExam.dir/Vertex.cpp.obj	851f079830e86456
+443	2227	8180697329539923	CMakeFiles/VSiM_FolderExam.dir/Camera.cpp.obj	b6da955fae4a7aac
+463	2649	8180697329744948	CMakeFiles/VSiM_FolderExam.dir/WorldAxis.cpp.obj	6035ea73210826dc
+460	2662	8180697329704936	CMakeFiles/VSiM_FolderExam.dir/VisualObj.cpp.obj	74e46b166c5167b6
+447	2693	8180697329579920	CMakeFiles/VSiM_FolderExam.dir/ObjMesh.cpp.obj	c3a871911d8637c
+427	2775	8180697329379835	CMakeFiles/VSiM_FolderExam.dir/VSiM_FolderExam_autogen/mocs_compilation.cpp.obj	b83deaaa7a6be7b8
+439	2815	8180697329499925	CMakeFiles/VSiM_FolderExam.dir/VWindow.cpp.obj	3ffa99220bd07636
+431	2944	8180697329419837	CMakeFiles/VSiM_FolderExam.dir/main.cpp.obj	21a627c8172e80b6
+451	3024	8180697329614931	CMakeFiles/VSiM_FolderExam.dir/Renderer.cpp.obj	dc6fd0066ecbabba
+435	3231	8180697329459841	CMakeFiles/VSiM_FolderExam.dir/MainWindow.cpp.obj	42cbcb8983588ec9
+3231	3508	8180697357414520	VSiM_FolderExam.exe	6faf78f7d67ca605
+26	114	8180697858266059	CMakeFiles/PreBuildCommandCV	6a5d2032480ad4cf
+26	114	8180697858266059	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandCV	6a5d2032480ad4cf
+19	114	8180697858196062	CMakeFiles/PreBuildCommandCF	69bc4921b3722d38
+19	114	8180697858196062	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandCF	69bc4921b3722d38
+32	121	8180697858326063	CMakeFiles/PreBuildCommandTF	df49320650e17666
+32	121	8180697858326063	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandTF	df49320650e17666
+37	121	8180697858381071	CMakeFiles/PreBuildCommandTV	4b2d793f03a61bf7
+37	121	8180697858381071	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandTV	4b2d793f03a61bf7
+14	99	8180698409008142	CMakeFiles/PreBuildCommandCF	69bc4921b3722d38
+14	99	8180698409008142	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandCF	69bc4921b3722d38
+21	106	8180698409078209	CMakeFiles/PreBuildCommandCV	6a5d2032480ad4cf
+21	106	8180698409078209	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandCV	6a5d2032480ad4cf
+27	111	8180698409138213	CMakeFiles/PreBuildCommandTF	df49320650e17666
+27	111	8180698409138213	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandTF	df49320650e17666
+33	123	8180698409198213	CMakeFiles/PreBuildCommandTV	4b2d793f03a61bf7
+33	123	8180698409198213	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/CMakeFiles/PreBuildCommandTV	4b2d793f03a61bf7
+123	154	8180698410358295	.qt/rcc/qrc_VSiM_FolderExam.cpp	e8a74a9b40d9d62e
+123	154	8180698410358295	A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/.qt/rcc/qrc_VSiM_FolderExam.cpp	e8a74a9b40d9d62e
+154	205	8180698410408290	CMakeFiles/VSiM_FolderExam.dir/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug/.qt/rcc/qrc_VSiM_FolderExam.cpp.obj	a3a60aff82c179ba
+205	322	8180698410918331	VSiM_FolderExam.exe	6faf78f7d67ca605

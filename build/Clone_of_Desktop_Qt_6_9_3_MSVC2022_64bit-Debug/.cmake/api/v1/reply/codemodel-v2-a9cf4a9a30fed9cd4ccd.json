@@ -1,0 +1,133 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-db612ab021f1784711ee.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "VSiM_FolderExam",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "PreBuildCommandCF::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PreBuildCommandCF-Debug-c6260b2b99dd25ee165b.json",
+					"name" : "PreBuildCommandCF",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PreBuildCommandCV::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PreBuildCommandCV-Debug-d4ee47fd444a29b542ee.json",
+					"name" : "PreBuildCommandCV",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PreBuildCommandTF::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PreBuildCommandTF-Debug-3d47460a27b1d619ddb4.json",
+					"name" : "PreBuildCommandTF",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PreBuildCommandTV::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PreBuildCommandTV-Debug-f1192c7e39426930a141.json",
+					"name" : "PreBuildCommandTV",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Shaders::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Shaders-Debug-8f9e0a9c3136f299c76b.json",
+					"name" : "Shaders",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VSiM_FolderExam::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VSiM_FolderExam-Debug-76fbce43d6bc3920ef0d.json",
+					"name" : "VSiM_FolderExam",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VSiM_FolderExam_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VSiM_FolderExam_autogen-Debug-8b0aca52dbd75857bb13.json",
+					"name" : "VSiM_FolderExam_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VSiM_FolderExam_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VSiM_FolderExam_autogen_timestamp_deps-Debug-0514af48236398637c53.json",
+					"name" : "VSiM_FolderExam_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "VSiM_FolderExam_other_files::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-VSiM_FolderExam_other_files-Debug-479e9d48fe110dcc546b.json",
+					"name" : "VSiM_FolderExam_other_files",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26/build/Clone_of_Desktop_Qt_6_9_3_MSVC2022_64bit-Debug",
+		"source" : "A:/School/Vizualisation and Simulation/Comps/VSiM_FolderExam26"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
