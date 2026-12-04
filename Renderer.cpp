@@ -350,26 +350,26 @@ void Renderer::startNextFrame()
 
         bool hitTerrain = sampleTerrainAtXZ(terrain, pos.x(), pos.z(), groundY, normal);
 
-        static int logFrameCounter = 0;
-        ++logFrameCounter;
+        //static int logFrameCounter = 0;
+        //++logFrameCounter;
 
         // Log every 10th frame, or immediately if velocity jumps above 5.0 units/sec
-        if (logFrameCounter % 10 == 0 || mBallVelocity.length() > 5.0f)
-        {
-            qDebug().nospace()
-            << "frame=" << logFrameCounter
-            << " hit=" << hitTerrain
-            << " pos=(" << pos.x() << ", " << pos.y() << ", " << pos.z() << ")"
-            << " groundY=" << groundY
-            << " normal=(" << normal.x() << ", " << normal.y() << ", " << normal.z() << ")"
-            << " vel=(" << mBallVelocity.x() << ", " << mBallVelocity.y() << ", " << mBallVelocity.z() << ")"
-            << " speed=" << mBallVelocity.length();
-        }
+        //if (logFrameCounter % 10 == 0 || mBallVelocity.length() > 5.0f)
+        //{
+          //  qDebug().nospace()
+          //  << "frame=" << logFrameCounter
+          //  << " hit=" << hitTerrain
+          //  << " pos=(" << pos.x() << ", " << pos.y() << ", " << pos.z() << ")"
+          //  << " groundY=" << groundY
+          //  << " normal=(" << normal.x() << ", " << normal.y() << ", " << normal.z() << ")"
+          //  << " vel=(" << mBallVelocity.x() << ", " << mBallVelocity.y() << ", " << mBallVelocity.z() << ")"
+          //  << " speed=" << mBallVelocity.length();
+        //}
 
         if (hitTerrain)
         {
-            // 1. Keep the ball resting on top of the terrain surface (adjust 0.5f to your ball's radius)
-            const float ballRadius = 0.5f;
+            // 1. Keep the ball resting on top of the terrain surface
+            const float ballRadius = 1.f;
             float desiredY = groundY + ballRadius;
             float deltaY = desiredY - pos.y();
 
